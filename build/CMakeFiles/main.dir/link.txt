@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/main.dir/link.d CMakeFiles/main.dir/src/mouse_cursor_icon.c.o CMakeFiles/main.dir/src/hal/hal.c.o CMakeFiles/main.dir/src/main.c.o -o /home/dhruv/projects/lvgl/arc_design_lvgl/bin/main  lvgl/lib/liblvgl.a lvgl/lib/liblvgl_thorvg.a /usr/lib/x86_64-linux-gnu/libSDL2.so -lm -lpthread lvgl/lib/liblvgl.a lvgl/lib/liblvgl_thorvg.a

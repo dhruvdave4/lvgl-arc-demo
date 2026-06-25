@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/dhruv/projects/lvgl/arc_design_lvgl/build/cmake_install.cmake",
+		"/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

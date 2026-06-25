@@ -1,0 +1,16 @@
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/run.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/main.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/edit_cache.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/rebuild_cache.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/list_install_components.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/install.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/install/local.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/CMakeFiles/install/strip.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/lvgl.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/lvgl_thorvg.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/edit_cache.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/rebuild_cache.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/list_install_components.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/install.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/install/local.dir
+/home/dhruv/projects/lvgl/arc_design_lvgl/build/lvgl/CMakeFiles/install/strip.dir
