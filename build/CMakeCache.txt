@@ -279,7 +279,7 @@ FETCHCONTENT_UPDATES_DISCONNECTED:BOOL=OFF
 FREERTOS_PORT:STRING=GCC_POSIX
 
 //Path to LVGL Pro Project folder
-LVGL_PRO_PROJECT_DIR:PATH=
+LVGL_PRO_PROJECT_DIR:PATH=/path/to/your/lvgl-pro-project
 
 //Can be used to specify the include dir containing lv_conf.h,
 // to be used in conjunction with LV_CONF_INCLUDE_SIMPLE
